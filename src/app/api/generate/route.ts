@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { generateAdCreative, AdAngle, CreativeType } from "@/lib/anthropic";
+import { generateAdCreative, AdAngle, CreativeType } from "@/lib/groq";
 import { z } from "zod";
 
 const schema = z.object({
